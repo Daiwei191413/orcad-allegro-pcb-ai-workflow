@@ -1,0 +1,8 @@
+interface:
+  display_name: "OrCAD / Allegro PCB AI 工作流"
+  short_description: "以证据关卡管理 Capture 到 Allegro 制造候选"
+  brand_color: "#7A1FA2"
+  default_prompt: "Use $orcad-allegro-pcb-ai-workflow to establish a version-bound Cadence PCB workflow and report each gate with evidence."
+policy:
+  allow_implicit_invocation: true
+
