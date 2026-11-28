@@ -35,14 +35,9 @@ Use the script to detect state contradictions. Do not use it to assert electrica
 
 ## Deliver
 
-Report:
+Use the [engineering handoff record](assets/engineering-handoff.md) to report what changed, the exact version, checks that actually ran, and the next verification step. Tie findings that affect connectivity, footprint adoption, constraints, or fabrication to their source and location. If an input is missing or sources disagree, mark the affected conclusion as pending, name the evidence still needed, and identify who can resolve it.
 
-- exact inputs and digest;
-- gates completed, held, pending, or out of scope;
-- source evidence and its location;
-- findings with location, impact, confidence, and owner;
-- exceptions and items requiring engineer or factory confirmation;
-- whether the result is analysis, a design candidate, a manufacturing candidate, or a human-approved release.
+Report Capture verification, Allegro board verification, CAM readback, physical validation, and human release separately. A native save-and-reopen check supports readability; attach current connectivity evidence and native rule reports for the electrical claims. A library review supports only the reviewed symbol and padstack revision. Record board adoption against the exact BRD that loaded it.
 
 Never order boards, approve payment, sign off production, or overwrite the only engineering source.
 

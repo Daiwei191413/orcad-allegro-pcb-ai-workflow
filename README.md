@@ -34,5 +34,5 @@ python -m unittest discover -s tests -v
 
 > 使用 `$orcad-allegro-pcb-ai-workflow`。工程路径是【填写】，范围是【新板/改板/只读审查/制造候选】，只操作 D 盘工程副本。先建立 G0 基线，再按实际 Cadence 原生证据推进；事实、推断和工程师决策分开记录。
 
-详细关卡见 [references/gates.md](references/gates.md)。
+详细关卡见 [references/gates.md](references/gates.md)。交付时可填写 [工程交接记录](assets/engineering-handoff.md)，同时保留版本、原生检查、CAM、实物和签核各自的证据。
 
